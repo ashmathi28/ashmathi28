@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- ============================================ -->
-<!--        ANIMATED HEADER (twinkling stars)     -->
+<!--     NEW ANIMATED HEADER (hosted SVG)         -->
 <!-- ============================================ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0EA5E9&height=220&section=header&text=ASHMATHI&fontSize=64&fontColor=FFFFFF&fontAlignY=36&desc=FINANCE%20%7C%20ECONOMICS%20%7C%20DATA%20ANALYTICS&descSize=17&descAlignY=58&animation=twinkling" width="100%" alt="Ashmathi - Finance and Data Analytics"/>
+<img src="https://raw.githubusercontent.com/ashmathi28/ashmathi28/main/assets/header.svg" width="100%" alt="Ashmathi - Finance, Economics, Data Analytics"/>
 
 <!-- LIVE MARKET-STYLE TICKER (stats taken from my projects) -->
 
