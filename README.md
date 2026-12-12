@@ -1,136 +1,238 @@
+ <div align="center">
 
-# 👋 Hey there, I'm Ashmathi!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0EA5E9&height=220&section=header&text=ASHMATHI&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=ECONOMICS%20%7C%20FINANCE%20%7C%20DATA%20ANALYTICS&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Economics+%28Data+Science%29+Undergraduate;Aspiring+Financial+Analyst;Investment+%26+Market+Research+Enthusiast;Turning+Data+into+Meaningful+Insights" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Economics+%28Data+Science%29+Undergraduate;Aspiring+Financial+Analyst;Finance+%26+Investment+Research+Enthusiast;Data+Analytics+%26+Visualization+Enthusiast" alt="Typing SVG" />
+<br/>
 
-**Economics | Finance | Data Analytics**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-[![Tableau](https://img.shields.io/badge/Tableau-Portfolio-E97627?style=for-the-badge&logo=tableau)](https://public.tableau.com/app/profile/ashmathi.a/vizzes)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arun.ashmathi2805@gmail.com)
+<a href="https://www.linkedin.com/in/ashmathi-a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://public.tableau.com/app/profile/ashmathi.a/vizzes"><img src="https://img.shields.io/badge/Tableau-Portfolio-E97627?style=for-the-badge&logo=tableau&logoColor=white"/></a>
+<a href="mailto:arun.ashmathi2805@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
 ---
 
-## 💫 About Me
+## 👩🏻‍💻 ABOUT ME
 
-I'm a second-year B.Sc. Economics (Data Science) student at **Shiv Nadar University, Chennai**, interested in the intersection of finance, economics and technology.
+I'm a second-year **B.Sc. Economics (Data Science)** student at **Shiv Nadar University, Chennai**, with a strong interest in finance, investment analysis and data analytics.
 
-I enjoy analysing financial information, exploring market trends and transforming complex datasets into meaningful insights.
+I enjoy working at the intersection of economics, finance and technology — using data-driven approaches to understand market trends, analyse financial information and derive meaningful insights.
 
 Currently gaining practical experience in **financial planning, investment analysis and financial reporting** through an internship.
 
-- 📊 Interested in financial analysis and investment research.
-- 📈 Exploring equity research, portfolio management and valuation.
-- 💻 Building data-driven projects using Python, SQL and Tableau.
-- 🤖 Working on AI-assisted financial reporting automation.
+- 📊 Exploring financial markets and investment opportunities.
+- 📈 Interested in equity research and portfolio management.
+- 💻 Building analytical projects using Python, SQL and Tableau.
+- 🤖 Developing AI-assisted financial reporting automation.
 
 ---
 
-## 🎯 Areas of Interest
-
-`Financial Analysis` `Investment Research` `Equity Research` `Portfolio Management` `Wealth Management` `Financial Modelling` `Econometrics` `Quantitative Analysis`
-
-## 🛠️ Tech Stack
+## 🎯 AREAS OF INTEREST
 
 <div align="center">
 
-### Programming & Data Analysis
-
-<img src="https://skillicons.dev/icons?i=python,mysql,r" />
-
-### Tools & Technologies
-
-<img src="https://skillicons.dev/icons?i=excel,tableau,git,github,vscode" />
-
-**Also familiar with:** Playwright · BeautifulSoup · Microsoft Excel
+| 📈 FINANCE | 📊 ANALYTICS |
+|:---:|:---:|
+| Financial Analysis | Econometrics |
+| Investment Research | Quantitative Analysis |
+| Equity Research | Business Intelligence |
+| Portfolio Management | Data Visualisation |
+| Wealth Management | Statistical Modelling |
+| Financial Modelling & Valuation | Market Research |
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## 🛠️ TECH STACK
 
-### 📊 01. Inflation Trend Analysis in India
-`Excel` `Tableau` `Macroeconomic Analysis`
+<div align="center">
 
-- Analysed monthly CPI data from 2015–2025.
+**PROGRAMMING & DATA ANALYSIS**
+
+<img src="https://skillicons.dev/icons?i=python,mysql,r&theme=dark" />
+
+<br/><br/>
+
+**TOOLS & TECHNOLOGIES**
+
+<img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
+<img src="https://img.shields.io/badge/BeautifulSoup-000000?style=for-the-badge"/>
+
+<br/><br/>
+
+**ANALYTICAL SKILLS**
+
+<img src="https://img.shields.io/badge/Statistical_Analysis-164E63?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data_Cleaning-164E63?style=flat-square"/>
+<img src="https://img.shields.io/badge/Financial_Analysis-164E63?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data_Modelling-164E63?style=flat-square"/>
+<img src="https://img.shields.io/badge/Data_Visualisation-164E63?style=flat-square"/>
+
+</div>
+
+---
+
+## 🚀 FEATURED PROJECTS
+
+<div align="center">
+
+### 01 · INFLATION TREND ANALYSIS IN INDIA
+
+<img src="https://img.shields.io/badge/EXCEL-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/TABLEAU-E97627?style=flat-square&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/MACROECONOMICS-164E63?style=flat-square"/>
+
+</div>
+
+- Analysed monthly Consumer Price Index (CPI) data from 2015–2025.
 - Examined inflation trends, category-wise price movements and seasonal patterns.
 - Developed interactive dashboards to communicate macroeconomic insights.
 
-### 🧵 02. Karnataka Silk Cocoon Market Analysis
-`Python` `Data Analysis` `Market Research`
+---
+
+<div align="center">
+
+### 02 · KARNATAKA SILK COCOON MARKET ANALYSIS
+
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/DATA_ANALYSIS-164E63?style=flat-square"/>
+<img src="https://img.shields.io/badge/MARKET_RESEARCH-164E63?style=flat-square"/>
+
+</div>
 
 - Studied silk cocoon price movements across five markets in Karnataka.
-- Explored market-level differences, volatility, seasonality and market arrivals.
+- Explored market-level differences, price volatility, seasonality and market arrivals.
 - Investigated how market trends can support informed selling decisions.
 
-### 🧪 03. Sericin: From Waste Stream to Shelf Price
-`Market Research` `Product Analysis`
+---
 
-- Researched commercial applications of sericin, a by-product of silk processing.
-- Examined products, ingredients and market pricing.
-- Explored its commercial value and potential applications.
+<div align="center">
 
-### 🛒 04. Olist E-Commerce Sales Analytics
-`Tableau` `SQL` `Data Modelling`
+### 03 · SERICIN: FROM WASTE STREAM TO SHELF PRICE
+
+<img src="https://img.shields.io/badge/MARKET_RESEARCH-164E63?style=flat-square"/>
+<img src="https://img.shields.io/badge/PRODUCT_ANALYSIS-164E63?style=flat-square"/>
+
+</div>
+
+- Researched the commercial applications of sericin, a by-product of silk processing.
+- Examined products, ingredient information and market pricing.
+- Explored its potential commercial value and applications.
+
+---
+
+<div align="center">
+
+### 04 · OLIST E-COMMERCE SALES ANALYTICS
+
+<img src="https://img.shields.io/badge/TABLEAU-E97627?style=flat-square&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/DATA_MODELLING-164E63?style=flat-square"/>
+
+</div>
 
 - Analysed an e-commerce dataset containing 100,000+ orders.
-- Modelled nine relational tables and developed 11 calculated fields.
-- Built interactive dashboards exploring sales, delivery performance and customer reviews.
+- Modelled a relational dataset involving nine tables and 11 calculated fields.
+- Developed interactive dashboards to explore profitability, delivery performance and customer reviews.
 
-### 💊 05. Medicine Inventory Tracker
-`MySQL` `Excel` `Database Management`
+---
+
+<div align="center">
+
+### 05 · MEDICINE INVENTORY TRACKER
+
+<img src="https://img.shields.io/badge/MYSQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXCEL-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/DATABASE_MANAGEMENT-164E63?style=flat-square"/>
+
+</div>
 
 - Designed a relational database to manage medicine inventory, expiry dates and transactions.
 - Implemented foreign key constraints and structured database relationships.
-- Created SQL views to identify stock shortages and upcoming expiry windows.
+- Created automated SQL views to identify stock shortages and upcoming expiry windows.
 
-### 💹 06. Financial Planning & Reporting Automation
-`Financial Analysis` `Python` `AI-assisted Automation`
+---
+
+<div align="center">
+
+### 06 · FINANCIAL PLANNING & REPORTING AUTOMATION
+
+<img src="https://img.shields.io/badge/FINANCIAL_ANALYSIS-164E63?style=flat-square"/>
+<img src="https://img.shields.io/badge/DOCUMENT_PROCESSING-164E63?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI_AUTOMATION-0EA5E9?style=flat-square"/>
+
+</div>
 
 - Working on an Annual Financial Review Generator to streamline financial report preparation.
-- Exploring automated extraction and processing of financial information from Excel workbooks and investment documents.
-- Developing structured reporting workflows for financial planners.
-- Working on simplifying client fact-finding and information collection.
+- Exploring automated extraction and processing of financial information from Excel workbooks and supplementary investment documents.
+- Developing a structured reporting workflow to support financial planners in preparing annual client reviews.
+- Working on simplifying the client fact-finding and information collection process.
 
 ---
 
-## 📜 Certifications
+## 📜 CERTIFICATIONS
 
-- Introduction to Tableau – Simplilearn
-- Data Analytics Job Simulation – Deloitte
-- Data Science with Python – Finlatics
-- Power BI for Beginners – Simplilearn / Microsoft
+| Certification | Platform |
+|:---|:---|
+| Introduction to Tableau | Simplilearn |
+| Data Analytics Job Simulation | Deloitte |
+| Data Science with Python | Finlatics |
+| Power BI for Beginners | Simplilearn / Microsoft |
 
 ---
 
-## 📈 GitHub Statistics
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ashmathi28&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=FFFFFF"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashmathi28&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=FFFFFF"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=ashmathi28&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
 
 </div>
 
 ---
 
-## 🌐 Let's Connect!
+## 🐍 CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-Always curious about markets, data and the stories behind the numbers.
-
-[LinkedIn](YOUR_LINKEDIN_URL) · [Tableau Public](https://public.tableau.com/app/profile/ashmathi.a/vizzes) · [Email](mailto:arun.ashmathi2805@gmail.com)
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=38BDF8" alt="Profile views" />
+<img src="https://raw.githubusercontent.com/ashmathi28/ashmathi28/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
 
 </div>
 
+---
+
+## 🤝 LET'S CONNECT
+
+<div align="center">
+
+Interested in finance, data analytics, investment research or meaningful collaborations?
+
+**Let's connect!**
+
+<a href="https://www.linkedin.com/in/ashmathi-a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://public.tableau.com/app/profile/ashmathi.a/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white"/></a>
+<a href="mailto:arun.ashmathi2805@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ashmathi28&style=for-the-badge&color=164E63&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+*"Always curious about markets, data and the stories behind the numbers."*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:164E63,100:0F172A&height=110&section=footer" width="100%"/>
+
+</div>
