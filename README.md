@@ -1,16 +1,41 @@
- <div align="center">
+ 
+<div align="center">
 
-<!-- Animated Finance Ticker -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=1800&pause=500&color=42D9F5&center=true&vCenter=true&width=900&lines=MARKET+WATCH+%E2%80%A2+EQUITY+RESEARCH+%E2%80%A2+INVESTMENT+ANALYSIS;FINANCIAL+MODELLING+%E2%80%A2+PORTFOLIO+MANAGEMENT;DATA+ANALYTICS+%E2%80%A2+QUANTITATIVE+INSIGHTS" alt="Finance Ticker"/>
+<!-- Animated Header -->
+<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:0F172A,50:164E63,100:0EA5E9&text=ASHMATHI&fontColor=FFFFFF&fontSize=55&fontAlignY=40&desc=FINANCE%20%C3%97%20DATA%20ANALYTICS&descSize=16&descAlignY=62&animation=fadeIn" width="100%"/>
 
 <br/>
 
-<!-- Main Animated Introduction -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=42D9F5&center=true&vCenter=true&width=850&lines=Aspiring+Financial+Analyst;Exploring+Investment+Research;Turning+Data+into+Financial+Insights;Passionate+about+Quantitative+Analysis;Finance+%C3%97+Data+Analytics" alt="Animated Introduction"/>
+<!-- Animated Financial Ticker -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=2200&pause=600&color=42D9F5&center=true&vCenter=true&width=850&lines=EQUITY+RESEARCH+%20%7C%20+INVESTMENT+ANALYSIS;FINANCIAL+MODELLING+%20%7C%20+PORTFOLIO+INSIGHTS;ECONOMETRICS+%20%7C%20+QUANTITATIVE+ANALYSIS;FINANCE+%20%7C%20+DATA+%20%7C%20+TECHNOLOGY" alt="Financial ticker"/>
+
+<br/>
+
+<!-- Main Animated Headline -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=2800&pause=1000&color=42D9F5&center=true&vCenter=true&width=850&height=55&lines=Finance+meets+Data.;Turning+Numbers+into+Insights.;Understanding+Markets+through+Data.;Building+Smarter+Financial+Solutions." alt="Introduction"/>
+
+<br/>
+
+<p>
+  <b>ECONOMICS UNDERGRADUATE</b> &nbsp;·&nbsp;
+  <b>ASPIRING FINANCIAL ANALYST</b> &nbsp;·&nbsp;
+  <b>DATA ANALYTICS ENTHUSIAST</b>
+</p>
+
+<br/>
+
+<img src="https://img.shields.io/badge/DOMAIN-FINANCE-164E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-INVESTMENT%20ANALYSIS-164E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/INTEREST-DATA%20SCIENCE-164E63?style=for-the-badge"/>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=2&section=header" width="85%"/>
 
 </div>
 
----   
+---
+
 
 ## 👩🏻‍💻 ABOUT ME
 
