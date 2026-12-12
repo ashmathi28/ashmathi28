@@ -1,36 +1,34 @@
- 
 <div align="center">
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:0F172A,50:164E63,100:0EA5E9&text=ASHMATHI&fontColor=FFFFFF&fontSize=55&fontAlignY=40&desc=FINANCE%20%C3%97%20DATA%20ANALYTICS&descSize=16&descAlignY=62&animation=fadeIn" width="100%"/>
+<!-- ============================================ -->
+<!--              ANIMATED PROFILE HEADER         -->
+<!-- ============================================ -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0EA5E9&height=200&section=header&text=ASHMATHI&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=FINANCE%20%7C%20ECONOMICS%20%7C%20DATA%20ANALYTICS&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Ashmathi - Finance and Data Analytics"/>
 
 <br/>
 
-<!-- Animated Financial Ticker -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=13&duration=2200&pause=600&color=42D9F5&center=true&vCenter=true&width=850&lines=EQUITY+RESEARCH+%20%7C%20+INVESTMENT+ANALYSIS;FINANCIAL+MODELLING+%20%7C%20+PORTFOLIO+INSIGHTS;ECONOMETRICS+%20%7C%20+QUANTITATIVE+ANALYSIS;FINANCE+%20%7C%20+DATA+%20%7C%20+TECHNOLOGY" alt="Financial ticker"/>
+<!-- FINANCIAL MARKET TICKER -->
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2200&pause=600&color=42D9F5&center=true&vCenter=true&width=900&lines=EQUITY+RESEARCH+%7C+INVESTMENT+ANALYSIS;FINANCIAL+MODELLING+%7C+PORTFOLIO+INSIGHTS;ECONOMETRICS+%7C+QUANTITATIVE+ANALYSIS;MARKET+TRENDS+%7C+FINANCIAL+INTELLIGENCE" alt="Financial Market Ticker"/>
 
 <br/>
 
-<!-- Main Animated Headline -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=2800&pause=1000&color=42D9F5&center=true&vCenter=true&width=850&height=55&lines=Finance+meets+Data.;Turning+Numbers+into+Insights.;Understanding+Markets+through+Data.;Building+Smarter+Financial+Solutions." alt="Introduction"/>
+<!-- PERSONAL INTRODUCTION -->
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2500&pause=900&color=42D9F5&center=true&vCenter=true&width=900&height=55&lines=Finance+meets+Data.;Turning+Numbers+into+Insights.;Understanding+Markets+through+Analytics.;Building+Smarter+Financial+Solutions." alt="Animated Introduction"/>
 
 <br/>
 
-<p>
-  <b>ECONOMICS UNDERGRADUATE</b> &nbsp;·&nbsp;
-  <b>ASPIRING FINANCIAL ANALYST</b> &nbsp;·&nbsp;
-  <b>DATA ANALYTICS ENTHUSIAST</b>
-</p>
-
-<br/>
-
-<img src="https://img.shields.io/badge/DOMAIN-FINANCE-164E63?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FOCUS-INVESTMENT%20ANALYSIS-164E63?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/INTEREST-DATA%20SCIENCE-164E63?style=for-the-badge"/>
+**ECONOMICS UNDERGRADUATE** &nbsp;·&nbsp; **ASPIRING FINANCIAL ANALYST** &nbsp;·&nbsp; **DATA ANALYTICS ENTHUSIAST**
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0F172A&height=2&section=header" width="85%"/>
+<img src="https://img.shields.io/badge/FOCUS-FINANCIAL%20ANALYSIS-164E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/INTEREST-INVESTMENT%20RESEARCH-164E63?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DOMAIN-DATA%20ANALYTICS-164E63?style=for-the-badge"/>
+
+<br/><br/>
 
 </div>
 
