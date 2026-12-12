@@ -1,41 +1,36 @@
 <div align="center">
 
 <!-- ============================================ -->
-<!--              ANIMATED PROFILE HEADER         -->
+<!--        ANIMATED HEADER (twinkling stars)     -->
 <!-- ============================================ -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0EA5E9&height=200&section=header&text=ASHMATHI&fontSize=60&fontColor=FFFFFF&fontAlignY=38&desc=FINANCE%20%7C%20ECONOMICS%20%7C%20DATA%20ANALYTICS&descSize=17&descAlignY=60&animation=fadeIn" width="100%" alt="Ashmathi - Finance and Data Analytics"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0EA5E9&height=220&section=header&text=ASHMATHI&fontSize=64&fontColor=FFFFFF&fontAlignY=36&desc=FINANCE%20%7C%20ECONOMICS%20%7C%20DATA%20ANALYTICS&descSize=17&descAlignY=58&animation=twinkling" width="100%" alt="Ashmathi - Finance and Data Analytics"/>
 
-<br/>
+<!-- LIVE MARKET-STYLE TICKER (stats taken from my projects) -->
 
-<!-- FINANCIAL MARKET TICKER -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2600&pause=500&color=22C55E&center=true&vCenter=true&width=900&height=30&repeat=true&lines=%E2%96%B2+CPI+DATA+ANALYSED+%C2%B7+2015%E2%80%932025+%C2%B7+120%2B+MONTHS;%E2%96%B2+E-COMMERCE+ORDERS+MODELLED+%C2%B7+100%2C000%2B;%E2%96%B2+RELATIONAL+TABLES+JOINED+%C2%B7+9+TABLES+%C2%B7+11+CALCULATED+FIELDS;%E2%96%B2+SILK+COCOON+MARKETS+TRACKED+%C2%B7+5+MARKETS+%C2%B7+KARNATAKA" alt="Market ticker"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=13&duration=2200&pause=600&color=42D9F5&center=true&vCenter=true&width=900&lines=EQUITY+RESEARCH+%7C+INVESTMENT+ANALYSIS;FINANCIAL+MODELLING+%7C+PORTFOLIO+INSIGHTS;ECONOMETRICS+%7C+QUANTITATIVE+ANALYSIS;MARKET+TRENDS+%7C+FINANCIAL+INTELLIGENCE" alt="Financial Market Ticker"/>
+<!-- MAIN TYPING INTRO -->
 
-<br/>
-
-<!-- PERSONAL INTRODUCTION -->
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2500&pause=900&color=42D9F5&center=true&vCenter=true&width=900&height=55&lines=Finance+meets+Data.;Turning+Numbers+into+Insights.;Understanding+Markets+through+Analytics.;Building+Smarter+Financial+Solutions." alt="Animated Introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=1000&color=42D9F5&center=true&vCenter=true&width=900&height=60&repeat=true&lines=Finance+meets+Data.;Turning+Numbers+into+Insights.;Understanding+Markets+through+Analytics.;Building+Smarter+Financial+Solutions." alt="Animated Introduction"/>
 
 <br/>
 
 **ECONOMICS UNDERGRADUATE** &nbsp;·&nbsp; **ASPIRING FINANCIAL ANALYST** &nbsp;·&nbsp; **DATA ANALYTICS ENTHUSIAST**
 
-<br/><br/>
+<br/>
 
 <img src="https://img.shields.io/badge/FOCUS-FINANCIAL%20ANALYSIS-164E63?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/INTEREST-INVESTMENT%20RESEARCH-164E63?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/DOMAIN-DATA%20ANALYTICS-164E63?style=for-the-badge"/>
 
-<br/><br/>
-
 </div>
 
----
-
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:164E63,100:0EA5E9&height=2" width="100%"/>
 
 ## 👩🏻‍💻 ABOUT ME
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=800&color=38BDF8&width=700&height=28&repeat=true&lines=B.Sc.+Economics+(Data+Science)+%C2%B7+Shiv+Nadar+University+Chennai;Second+year+%C2%B7+exploring+finance+%2B+data+careers;Currently+interning+in+financial+planning+%26+reporting" alt="About typing"/>
 
 I'm a second-year **B.Sc. Economics (Data Science)** student at **Shiv Nadar University, Chennai**, with a strong interest in finance, investment analysis and data analytics.
 
@@ -48,7 +43,7 @@ Currently gaining practical experience in **financial planning, investment analy
 - 💻 Building analytical projects using Python, SQL and Tableau.
 - 🤖 Developing AI-assisted financial reporting automation.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:164E63,100:0EA5E9&height=2" width="100%"/>
 
 ## 🎯 AREAS OF INTEREST
 
@@ -65,7 +60,7 @@ Currently gaining practical experience in **financial planning, investment analy
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:164E63,100:0EA5E9&height=2" width="100%"/>
 
 ## 🛠️ TECH STACK
 
@@ -97,11 +92,15 @@ Currently gaining practical experience in **financial planning, investment analy
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:164E63,100:0EA5E9&height=2" width="100%"/>
 
 ## 🚀 FEATURED PROJECTS
 
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=2500&pause=900&color=42D9F5&center=true&vCenter=true&width=700&height=28&repeat=true&lines=Macroeconomics+%C2%B7+Market+Research+%C2%B7+Databases;Dashboards+%C2%B7+Automation+%C2%B7+Financial+Reporting" alt="Projects typing"/>
+
+<br/><br/>
 
 ### 01 · INFLATION TREND ANALYSIS IN INDIA
 
@@ -114,8 +113,6 @@ Currently gaining practical experience in **financial planning, investment analy
 - Analysed monthly Consumer Price Index (CPI) data from 2015–2025.
 - Examined inflation trends, category-wise price movements and seasonal patterns.
 - Developed interactive dashboards to communicate macroeconomic insights.
-
----
 
 <div align="center">
 
@@ -131,8 +128,6 @@ Currently gaining practical experience in **financial planning, investment analy
 - Explored market-level differences, price volatility, seasonality and market arrivals.
 - Investigated how market trends can support informed selling decisions.
 
----
-
 <div align="center">
 
 ### 03 · SERICIN: FROM WASTE STREAM TO SHELF PRICE
@@ -145,8 +140,6 @@ Currently gaining practical experience in **financial planning, investment analy
 - Researched the commercial applications of sericin, a by-product of silk processing.
 - Examined products, ingredient information and market pricing.
 - Explored its potential commercial value and applications.
-
----
 
 <div align="center">
 
@@ -162,8 +155,6 @@ Currently gaining practical experience in **financial planning, investment analy
 - Modelled a relational dataset involving nine tables and 11 calculated fields.
 - Developed interactive dashboards to explore profitability, delivery performance and customer reviews.
 
----
-
 <div align="center">
 
 ### 05 · MEDICINE INVENTORY TRACKER
@@ -177,8 +168,6 @@ Currently gaining practical experience in **financial planning, investment analy
 - Designed a relational database to manage medicine inventory, expiry dates and transactions.
 - Implemented foreign key constraints and structured database relationships.
 - Created automated SQL views to identify stock shortages and upcoming expiry windows.
-
----
 
 <div align="center">
 
@@ -195,7 +184,7 @@ Currently gaining practical experience in **financial planning, investment analy
 - Developing a structured reporting workflow to support financial planners in preparing annual client reviews.
 - Working on simplifying the client fact-finding and information collection process.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:164E63,100:0EA5E9&height=2" width="100%"/>
 
 ## 📜 CERTIFICATIONS
 
@@ -206,7 +195,7 @@ Currently gaining practical experience in **financial planning, investment analy
 | Data Science with Python | Finlatics |
 | Power BI for Beginners | Simplilearn / Microsoft |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:164E63,100:0EA5E9&height=2" width="100%"/>
 
 ## 📊 GITHUB ANALYTICS
 
@@ -218,13 +207,18 @@ Currently gaining practical experience in **financial planning, investment analy
 
 <br/><br/>
 
+<!-- Activity graph: reads like a price chart -->
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ashmathi28&bg_color=0F172A&color=38BDF8&line=0EA5E9&point_color=FFFFFF&area=true&area_color=0EA5E9&hide_border=true&custom_title=Contribution%20Activity%20%C2%B7%20Last%2031%20Days" alt="Contribution activity graph"/>
+
+<br/><br/>
+
 <img width="70%" src="https://streak-stats.demolab.com?user=ashmathi28&theme=tokyonight&hide_border=true&background=0F172A&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8"/>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:164E63,100:0EA5E9&height=2" width="100%"/>
 
-## 🐍 CONTRIBUTION ACTIVITY
+## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
 
@@ -232,15 +226,15 @@ Currently gaining practical experience in **financial planning, investment analy
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:164E63,100:0EA5E9&height=2" width="100%"/>
 
 ## 🤝 LET'S CONNECT
 
 <div align="center">
 
-Interested in finance, data analytics, investment research or meaningful collaborations?
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=900&color=42D9F5&center=true&vCenter=true&width=800&height=40&repeat=true&lines=Interested+in+finance+and+data+analytics%3F;Equity+research+%C2%B7+investment+analysis+%C2%B7+collaborations;Let's+connect!" alt="Connect typing"/>
 
-**Let's connect!**
+<br/>
 
 <a href="https://www.linkedin.com/in/ashmathi-a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://public.tableau.com/app/profile/ashmathi.a/vizzes"><img src="https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white"/></a>
@@ -254,6 +248,6 @@ Interested in finance, data analytics, investment research or meaningful collabo
 
 *"Always curious about markets, data and the stories behind the numbers."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:164E63,100:0F172A&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,50:164E63,100:0F172A&height=120&section=footer&animation=twinkling" width="100%"/>
 
 </div>
