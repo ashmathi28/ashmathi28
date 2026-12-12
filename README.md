@@ -1,14 +1,19 @@
-<div align="center">
+ <div align="center">
 
-<!-- Animated Finance Ticker -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=1800&pause=500&color=42D9F5&center=true&vCenter=true&width=900&lines=MARKET+WATCH+%E2%80%A2+EQUITY+RESEARCH+%E2%80%A2+INVESTMENT+ANALYSIS;FINANCIAL+MODELLING+%E2%80%A2+PORTFOLIO+MANAGEMENT;DATA+ANALYTICS+%E2%80%A2+QUANTITATIVE+INSIGHTS" alt="Finance Ticker"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0EA5E9&height=220&section=header&text=ASHMATHI&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=ECONOMICS%20%7C%20FINANCE%20%7C%20DATA%20ANALYTICS&descSize=16&descAlignY=58&animation=fadeIn" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Economics+%28Data+Science%29+Undergraduate;Aspiring+Financial+Analyst;Investment+%26+Market+Research+Enthusiast;Turning+Data+into+Meaningful+Insights" />
 
 <br/>
 
-<!-- Main Animated Introduction -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=42D9F5&center=true&vCenter=true&width=850&lines=Aspiring+Financial+Analyst;Exploring+Investment+Research;Turning+Data+into+Financial+Insights;Passionate+about+Quantitative+Analysis;Finance+%C3%97+Data+Analytics" alt="Animated Introduction"/>
+<a href="https://www.linkedin.com/in/ashmathi-a/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://public.tableau.com/app/profile/ashmathi.a/vizzes"><img src="https://img.shields.io/badge/Tableau-Portfolio-E97627?style=for-the-badge&logo=tableau&logoColor=white"/></a>
+<a href="mailto:arun.ashmathi2805@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
+
+---   
+
 ## 👩🏻‍💻 ABOUT ME
 
 I'm a second-year **B.Sc. Economics (Data Science)** student at **Shiv Nadar University, Chennai**, with a strong interest in finance, investment analysis and data analytics.
